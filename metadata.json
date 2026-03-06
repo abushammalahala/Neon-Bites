@@ -1,0 +1,5 @@
+{
+  "name": "Neon Bites",
+  "description": "A high-energy cyberpunk dining experience where culinary innovation meets neon aesthetics.",
+  "requestFramePermissions": ["geolocation"]
+}
